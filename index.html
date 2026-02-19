@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>🌤 Weather App</h1>
+        <div class="controls">
+            <button id="darkModeBtn" class="icon-btn" title="Toggle Dark Mode">🌙</button>
+            <button id="locationBtn" class="icon-btn" title="Use My Location">📍</button>
+            <button id="unitToggle" class="unit-btn">°F</button>
+        </div>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city name...">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="recentSearches" class="recent-searches"></div>
+
+    <p id="statusMessage"></p>
+
+    <div id="weatherCard" class="weather-card" style="display:none;">
+        <h2 id="cityName"></h2>
+        <div class="current-weather">
+            <div class="weather-icon" id="weatherIcon">☀️</div>
+            <p class="temp"><span id="temperature"></span><span id="unit">°C</span></p>
+        </div>
+        <p id="condition"></p>
+        <div class="weather-details">
+            <p>💨 Wind: <span id="windSpeed"></span> km/h</p>
+            <p>💧 Humidity: <span id="humidity"></span>%</p>
+        </div>
+
+        <div id="hourlyForecast" class="hourly-forecast"></div>
+        <div id="forecast" class="forecast"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
